@@ -1,0 +1,6 @@
+{
+  "name": "همراه حساب — Hamrah Hesab",
+  "description": "سیستم جامع مدیریت چک‌ها، سرمایه‌گذاران، قراردادهای اقساطی و جریان نقدینگی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

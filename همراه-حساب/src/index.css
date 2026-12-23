@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-info: #1D4ED8;
+  --color-on-info: #FFFFFF;
+  --color-info-container: #DBEAFE;
+  --color-on-info-container: #1E3A8A;
+
+  --color-light-primary: #002246;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #133863;
+  --color-light-on-primary-container: #D4E3FF;
+  --color-light-secondary: #545F72;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D7E3FA;
+  --color-light-on-secondary-container: #263142;
+  --color-light-tertiary: #855323;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDCC1;
+  --color-light-on-tertiary-container: #4C2700;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF9FD;
+  --color-light-on-background: #1A1C1F;
+  --color-light-surface: #FAF9FD;
+  --color-light-surface-dim: #DAD9DE;
+  --color-light-surface-bright: #FAF9FD;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F7;
+  --color-light-surface-container: #EEEDF2;
+  --color-light-surface-container-high: #E8E8EC;
+  --color-light-surface-container-highest: #E3E2E6;
+  --color-light-on-surface: #1A1C1F;
+  --color-light-surface-variant: #DFE2EC;
+  --color-light-on-surface-variant: #43474F;
+  --color-light-outline: #737780;
+  --color-light-outline-variant: #C3C6D0;
+
+  --color-dark-primary: #A8C8FB;
+  --color-dark-on-primary: #08315B;
+  --color-dark-primary-container: #133863;
+  --color-dark-on-primary-container: #D4E3FF;
+  --color-dark-secondary: #BBC7DD;
+  --color-dark-on-secondary: #263142;
+  --color-dark-secondary-container: #3C475A;
+  --color-dark-on-secondary-container: #D7E3FA;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #121316;
+  --color-dark-on-background: #E3E2E6;
+  --color-dark-surface: #121316;
+  --color-dark-surface-container-lowest: #0D0E11;
+  --color-dark-surface-container-low: #1A1C1F;
+  --color-dark-surface-container: #1E2023;
+  --color-dark-surface-container-high: #292A2D;
+  --color-dark-on-surface: #E3E2E6;
+  --color-dark-on-surface-variant: #C3C6D0;
+  --color-dark-outline: #8D919A;
+  --color-dark-outline-variant: #43474F;
+
+  --font-display: "Vazirmatn", sans-serif;
+  --font-headline: "Vazirmatn", sans-serif;
+  --font-title: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-label: "Vazirmatn", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 16px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth tabular numerals for all financial metrics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars on horizontal filter bars cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

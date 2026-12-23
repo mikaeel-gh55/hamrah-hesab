@@ -1,0 +1,427 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد مالی — همراه حساب</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7032d703e65eee34===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+        'light-primary': '#002246',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#133863',
+        'light-on-primary-container': '#D4E3FF',
+        'light-secondary': '#545F72',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E3FA',
+        'light-on-secondary-container': '#263142',
+        'light-tertiary': '#855323',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC1',
+        'light-on-tertiary-container': '#4C2700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1C1F',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DE',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF2',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1F',
+        'light-surface-variant': '#DFE2EC',
+        'light-on-surface-variant': '#43474F',
+        'light-outline': '#737780',
+        'light-outline-variant': '#C3C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#A8C8FB',
+        'dark-primary': '#A8C8FB',
+        'dark-on-primary': '#08315B',
+        'dark-primary-container': '#133863',
+        'dark-on-primary-container': '#D4E3FF',
+        'dark-secondary': '#BBC7DD',
+        'dark-on-secondary': '#263142',
+        'dark-secondary-container': '#3C475A',
+        'dark-on-secondary-container': '#D7E3FA',
+        'dark-tertiary': '#FBB980',
+        'dark-on-tertiary': '#4C2700',
+        'dark-tertiary-container': '#562D00',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1F',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474F',
+        'dark-on-surface-variant': '#C3C6D0',
+        'dark-outline': '#8D919A',
+        'dark-outline-variant': '#43474F',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#3F5F8D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface">
+
+    <!-- Shared App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance</span>
+        </div>
+        <div class="flex flex-col">
+          <h1 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">همراه حساب</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">پنجشنبه ۱۴۰۳/۰۹/۲۹ • مدیر کسب‌وکار</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#" aria-label="درخواست‌های در انتظار تایید (۳ مورد)" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]">notifications</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-error text-light-on-error tabular-nums">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">۳</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-24 flex flex-col gap-gutter-xl">
+
+      <!-- Hero Summary: Total Active Checks & Face Value -->
+      <section aria-label="خلاصه کل چک‌های فعال" class="bg-light-primary text-light-on-primary rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">مبلغ کل چک‌های فعال</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">
+            ۳۴ فقره چک فعال
+          </span>
+        </div>
+        <div class="flex items-baseline gap-gutter-sm">
+          <span class="font-display text-display-lg-mobile text-light-on-primary tabular-nums" data-design-text-token="display-lg-mobile">۴,۸۵۰,۰۰۰,۰۰۰</span>
+          <span class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">تومان</span>
+        </div>
+        <div class="pt-gutter-md border-t border-light-primary-container flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">سرمایه کل سرمایه‌گذاران</span>
+            <span class="font-title text-title-md text-light-on-primary tabular-nums" data-design-text-token="title-md">۳,۲۰۰,۰۰۰,۰۰۰ تومان</span>
+          </div>
+          <a href="#" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-on-primary text-light-primary font-label text-label-md" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span>ثبت چک</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Check Status Metrics (2x2 Grid) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">وضعیت چک‌ها</h2>
+          <a href="#" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">مشاهده همه</a>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Due Soon -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">نزدیک سررسید</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-warning" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">۶ فقره</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">۴۸۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </article>
+
+          <!-- Overdue -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">سررسید گذشته</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-light-error" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-title-lg text-light-error tabular-nums" data-design-text-token="title-lg">۲ فقره</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">۱۴۵,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </article>
+
+          <!-- Collected -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">وصول شده</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-title-lg text-success tabular-nums" data-design-text-token="title-lg">۱۹ فقره</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">۲,۹۱۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </article>
+
+          <!-- Bounced -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">چک‌های برگشتی</span>
+              <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">report</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-title-lg text-light-error tabular-nums" data-design-text-token="title-lg">۱ فقره</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">۸۵,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Cash Flow & Accounts Receivable / Payable -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">خلاصه حساب‌ها و جریان نقدینگی</h2>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md divide-y divide-light-outline-variant">
+          <div class="grid grid-cols-2 divide-x divide-x-reverse divide-light-outline-variant">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">کل دریافتنی‌ها</span>
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">۱,۶۸۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">کل پرداختنی‌ها</span>
+              <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">۵۳۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">قابل پرداخت به سرمایه‌گذاران</span>
+            <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">۴۱۲,۰۰۰,۰۰۰ تومان</span>
+          </div>
+
+          <div class="grid grid-cols-2 divide-x divide-x-reverse divide-light-outline-variant bg-light-surface-container-low">
+            <div class="p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">south_west</span>
+              <div class="flex flex-col">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ورودی نقدی (آذر)</span>
+                <span class="font-label text-label-md text-success tabular-nums" data-design-text-token="label-md">+۱,۴۲۰,۰۰۰,۰۰۰</span>
+              </div>
+            </div>
+            <div class="p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">north_east</span>
+              <div class="flex flex-col">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">خروجی نقدی (آذر)</span>
+                <span class="font-label text-label-md text-light-error tabular-nums" data-design-text-token="label-md">-۹۶۵,۰۰۰,۰۰۰</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pending Approval Requests (Admin View) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">درخواست‌های در انتظار تایید</h2>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">۳ مورد</span>
+          </div>
+          <a href="#" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">مرکز تایید</a>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">درخواست حذف چک صیاد</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ثبت توسط: سارا محمدی (حسابدار) • ۱۴۰۳/۰۹/۲۹</p>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">در انتظار</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            چک شماره ۴۸۲۹۱۰ (بانک ملت) — مبلغ ۱۲۰,۰۰۰,۰۰۰ تومان • دلیل: ثبت تکراری توسط مشتری
+          </p>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" class="flex-1 py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">تایید و اجرا</button>
+            <button type="button" class="flex-1 py-gutter-sm px-gutter-md rounded bg-light-surface-container-low text-light-error font-label text-label-md" data-design-text-token="label-md">رد درخواست</button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Recent Transactions -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">تراکنش‌های اخیر</h2>
+          <a href="#" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">همه تراکنش‌ها</a>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-light-outline-variant">
+            <li class="flex items-center justify-between gap-gutter-md p-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">south_west</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">وصول چک شماره ۷۷۴۱۲۰</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">کارگاه صنعتی پارس • ۱۴۰۳/۰۹/۲۸</span>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-success tabular-nums shrink-0" data-design-text-token="label-md">+۴۲۰,۰۰۰,۰۰۰</span>
+            </li>
+
+            <li class="flex items-center justify-between gap-gutter-md p-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-9 h-9 rounded-full bg-info-container text-on-info-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">swap_horiz</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">واگذاری چک به سرمایه‌گذار</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">آقای بهرامی • ۱۴۰۳/۰۹/۲۷</span>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-info tabular-nums shrink-0" data-design-text-token="label-md">+۲۳۵,۰۰۰,۰۰۰</span>
+            </li>
+
+            <li class="flex items-center justify-between gap-gutter-md p-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">پرداخت سود سرمایه‌گذار</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">خانم رضایی • ۱۴۰۳/۰۹/۲۶</span>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-light-error tabular-nums shrink-0" data-design-text-token="label-md">-۴۸,۰۰۰,۰۰۰</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sample Data Indicator -->
+      <p class="text-center font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        اعداد فوق داده‌های نمونه جهت نمایش رابط کاربری هستند (واحد: تومان)
+      </p>
+
+    </main>
+
+    <!-- Shared Bottom Navigation (6 Items) -->
+    <nav aria-label="منوی اصلی" class="fixed bottom-0 inset-x-0 z-20 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-xs py-gutter-sm grid grid-cols-6 gap-gutter-xs">
+      <a href="#" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">dashboard</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">داشبورد</span>
+      </a>
+      <a href="../check-list/CheckList.html" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">چک‌ها</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">حساب‌ها</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">group</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">سرمایه‌گذار</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">bar_chart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">گزارش‌ها</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">بیشتر</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+
+</body></html>
